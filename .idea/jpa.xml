@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JpaBuddyIdeaProjectConfig">
+    <option name="reLastEntityCreationPackage" value="src/main/java/org/example/model" />
+    <option name="reverseEngineeringLastDbConnectionId" value="d1e7131c-3801-4e26-8e29-8496a07c2d7b" />
+  </component>
+  <component name="JpaPluginProjectSettings" mapReferencesToBasicType="true" reExcludeTablePrefixes="" reExcludeColumnPrefixes="" reExcludeTableSuffixes="" reExcludeColumnSuffixes="" />
+</project>

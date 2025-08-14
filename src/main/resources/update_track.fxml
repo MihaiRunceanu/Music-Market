@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefWidth="400" prefHeight="450"
+            xmlns="http://javafx.com/javafx/23.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.controller.UpdateTrackController"
+            stylesheets="@theme.css">
+
+    <children>
+        <VBox spacing="15.0" alignment="CENTER" AnchorPane.topAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0">
+            <Label text="Update Track">
+                <font><Font size="20.0"/></font>
+            </Label>
+
+            <TextField fx:id="titleField" promptText="Title" />
+            <TextField fx:id="bpmField" promptText="BPM" />
+            <TextField fx:id="keyField" promptText="Key" />
+            <TextField fx:id="priceField" promptText="Price" />
+
+            <Button fx:id="uploadButton" text="Upload New Audio (Optional)" />
+            <Label fx:id="fileNameLabel" text="Current file" />
+
+            <Button fx:id="saveButton" text="Save Changes" />
+            <Label fx:id="errorLabel" textFill="red" text="" wrapText="true" />
+        </VBox>
+    </children>
+</AnchorPane>

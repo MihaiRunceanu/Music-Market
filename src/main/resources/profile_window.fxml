@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.controller.ProfileController"
+            stylesheets="@theme.css">
+    <center>
+        <VBox spacing="15.0" alignment="CENTER" style="-fx-padding: 30;">
+            <ImageView fx:id="profileImageView" fitWidth="120" fitHeight="120" preserveRatio="true"/>
+            <Button text="Change Picture" onAction="#handleChangePicture"/>
+
+            <Label text="Username:"/>
+            <TextField fx:id="usernameField" maxWidth="200"/>
+
+            <Label text="Description:"/>
+            <TextArea fx:id="descriptionArea" maxWidth="300" prefRowCount="4"/>
+
+            <Label fx:id="memberSinceLabel" style="-fx-font-style: italic;"/>
+
+            <HBox spacing="10">
+                <Button text="Save" onAction="#handleSave"/>
+                <Button text="Cancel" onAction="#handleCancel"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>
